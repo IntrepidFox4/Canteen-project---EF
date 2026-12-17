@@ -15,6 +15,29 @@ from data_io import (load_menu, load_students, load_orders,
 
 # Your subroutines go here, in the order you build them (bottom-up).
 
+# 1 Student menu
+# 1.1 Identify student
+def find_student(student_id):
+    return 
+# 1.2 Display menu
+
+# 1.3 Place order
+
+# 1.4 View/cancel order
+
+
+# 2 Kitchen report
+# 2.1 Calculate quantities
+
+# 2.2 Build collection list
+
+
+# 3 File operations
+# 3.1 load_data()
+
+# 3.2 save_data()
+
+
 
 def main():
     """The top box of your structure chart."""
